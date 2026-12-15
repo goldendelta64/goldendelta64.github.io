@@ -1,0 +1,789 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>帝王会所_帝王会所高端私享会籍_至尊服务体验</title>
+<meta name="description" content="帝王会所专注高端私享会籍服务，提供至尊接待、私人管家、专属宴席与名流社交空间，为贵宾打造私密、尊荣且值得信赖的圈层体验。">
+<meta name="keywords" content="帝王会所,帝王会所高端私享会籍,至尊服务体验,私人管家,名流社交">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.diwanghuisuo.example/">
+<meta property="og:title" content="帝王会所_帝王会所高端私享会籍_至尊服务体验">
+<meta property="og:description" content="帝王会所专注高端私享会籍服务，提供至尊接待、私人管家、专属宴席与名流社交空间。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "帝王会所",
+  "alternateName": "帝王会所高端私享会籍",
+  "url": "https://www.diwanghuisuo.example/",
+  "description": "帝王会所是专注高端私享会籍的品牌，提供至尊接待、私人管家、专属宴席与名流社交空间。",
+  "foundingDate": "2012",
+  "areaServed": "中国大陆",
+  "sameAs": ["https://www.diwanghuisuo.example/about"]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "帝王会所",
+  "url": "https://www.diwanghuisuo.example/",
+  "inLanguage": "zh-CN"
+}
+</script>
+<style>
+:root{
+  --brand:#7b3fbe;
+  --brand-deep:#41207a;
+  --brand-soft:#efe6fb;
+  --accent:#c9a24b;
+  --accent-soft:#f7efd9;
+  --ink:#1d1a26;
+  --ink-2:#3c3747;
+  --muted:#6a6478;
+  --bg:#f7f5fb;
+  --card:#ffffff;
+  --line:#e3ddee;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(65,32,122,.10);
+  --shadow-lg:0 18px 50px rgba(65,32,122,.16);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer}
+h1,h2,h3,h4{line-height:1.3;margin:0 0 .6em}
+p{margin:0 0 1em}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(1180px,92vw);margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6em 1em;z-index:99}
+.skip:focus{left:.5rem;top:.5rem}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(247,245,251,.92);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;gap:1rem;padding:.8rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;letter-spacing:.06em;font-size:1.22rem;color:var(--brand-deep)}
+.logo-mark{
+  width:2.1rem;height:2.1rem;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand),var(--brand-deep));
+  color:var(--accent);display:grid;place-items:center;font-size:1.05rem;font-weight:900;
+  box-shadow:var(--shadow);
+}
+.nav-links{display:none;gap:.2rem;margin-left:auto}
+.nav-links a{padding:.5rem .8rem;border-radius:999px;color:var(--ink-2);font-size:.95rem;transition:.25s}
+.nav-links a:hover,.nav-links a.is-active{background:var(--brand-soft);color:var(--brand-deep)}
+.nav-actions{display:flex;align-items:center;gap:.5rem;margin-left:auto}
+.nav-links+.nav-actions{margin-left:0}
+.search-box{display:flex;align-items:center;gap:.35rem;background:#fff;border:1px solid var(--line);border-radius:999px;padding:.28rem .35rem .28rem .8rem}
+.search-box input{border:0;background:transparent;outline:0;width:8.5rem;font:inherit;color:var(--ink);font-size:.9rem}
+.search-box button{border:0;background:var(--brand);color:#fff;border-radius:999px;padding:.35rem .8rem;font-size:.85rem;transition:.2s}
+.search-box button:hover{background:var(--brand-deep)}
+.menu-toggle{
+  display:inline-flex;flex-direction:column;gap:4px;justify-content:center;
+  width:2.6rem;height:2.6rem;border-radius:12px;border:1px solid var(--line);background:#fff;padding:.55rem;
+}
+.menu-toggle span{height:2px;background:var(--brand-deep);border-radius:2px;transition:.25s}
+.menu-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(6px) rotate(45deg)}
+.menu-toggle[aria-expanded="true"] span:nth-child(2){opacity:0}
+.menu-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+.mobile-panel{display:none;border-top:1px solid var(--line);padding:.6rem 0 1rem}
+.mobile-panel.open{display:block}
+.mobile-panel a{display:block;padding:.7rem .2rem;border-bottom:1px dashed var(--line);color:var(--ink-2)}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:radial-gradient(1100px 520px at 85% -10%,#2f1557 0%,transparent 60%),
+             linear-gradient(135deg,#1b0f30 0%,var(--brand-deep) 48%,#5b2a97 100%);
+  color:#fff;
+  padding:clamp(3rem,7vw,5.4rem) 0 clamp(3rem,6vw,4.6rem);
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -40% 40%;
+  height:120%;background:radial-gradient(circle at 50% 50%,rgba(201,162,75,.22),transparent 62%);
+  pointer-events:none;
+}
+.hero-grid{display:grid;gap:2.4rem;align-items:center;position:relative;z-index:1}
+.eyebrow{display:inline-flex;align-items:center;gap:.5rem;font-size:.82rem;letter-spacing:.16em;color:var(--accent);text-transform:uppercase;margin-bottom:1rem}
+.eyebrow::before{content:"";width:2.2rem;height:1px;background:var(--accent);opacity:.8}
+.hero h1{font-size:clamp(1.9rem,4.4vw,3.15rem);letter-spacing:.02em;margin-bottom:.7rem}
+.hero h1 em{font-style:normal;color:var(--accent)}
+.hero-lead{font-size:1.02rem;color:rgba(255,255,255,.86);max-width:36em}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.8rem;margin:1.6rem 0 1.9rem}
+.btn{display:inline-flex;align-items:center;gap:.5rem;border-radius:999px;padding:.78rem 1.6rem;font-weight:600;font-size:.95rem;border:1px solid transparent;transition:transform .2s,box-shadow .2s,background .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn-primary{background:linear-gradient(135deg,var(--accent),#e0bd63);color:#2b1d05;box-shadow:0 10px 26px rgba(201,162,75,.32)}
+.btn-ghost{background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.38);color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.18)}
+.hero-stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem;max-width:30rem}
+.stat{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);border-radius:14px;padding:.9rem 1rem}
+.stat b{display:block;font-size:1.5rem;color:var(--accent);letter-spacing:.02em}
+.stat span{font-size:.84rem;color:rgba(255,255,255,.75)}
+.hero-visual{position:relative}
+.hero-visual img{border-radius:22px;box-shadow:0 26px 60px rgba(0,0,0,.38);border:1px solid rgba(255,255,255,.18)}
+.hero-badge{
+  position:absolute;left:-.5rem;bottom:1.2rem;background:#fff;color:var(--brand-deep);
+  border-radius:14px;padding:.7rem 1rem;box-shadow:var(--shadow-lg);font-size:.85rem;font-weight:700;
+  display:flex;align-items:center;gap:.55rem;max-width:16rem;
+}
+.hero-badge i{width:.6rem;height:.6rem;border-radius:50%;background:#2ecc71;display:block;flex:0 0 auto}
+
+/* section base */
+section{padding:clamp(2.6rem,5.5vw,4.4rem) 0}
+.section-head{max-width:52rem;margin-bottom:2rem}
+.section-tag{display:inline-block;font-size:.78rem;letter-spacing:.18em;color:var(--brand);background:var(--brand-soft);border-radius:999px;padding:.28rem .85rem;margin-bottom:.7rem;font-weight:700}
+.section-head h2{font-size:clamp(1.5rem,3vw,2.15rem);color:var(--brand-deep)}
+.section-head p{color:var(--muted)}
+
+/* cards */
+.cards{display:grid;gap:1.2rem;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;
+  box-shadow:0 4px 16px rgba(65,32,122,.05);transition:transform .25s,box-shadow .25s,border-color .25s;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg);border-color:#cdbce8}
+.card-icon{
+  width:2.9rem;height:2.9rem;border-radius:12px;display:grid;place-items:center;font-size:1.3rem;
+  background:linear-gradient(135deg,var(--brand-soft),#fff);color:var(--brand-deep);border:1px solid var(--line);margin-bottom:.9rem;
+}
+.card h3{font-size:1.08rem;color:var(--brand-deep);margin-bottom:.4rem}
+.card p{color:var(--ink-2);font-size:.94rem;margin-bottom:.9rem}
+.card .meta{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:.6rem;flex-wrap:wrap}
+.tags{display:flex;gap:.35rem;flex-wrap:wrap}
+.tag{font-size:.74rem;background:var(--accent-soft);color:#6b5010;border-radius:999px;padding:.18rem .6rem}
+.like-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.3rem .8rem;font-size:.82rem;color:var(--ink-2);
+  display:inline-flex;align-items:center;gap:.35rem;transition:.2s;
+}
+.like-btn:hover{border-color:var(--brand);color:var(--brand-deep)}
+.like-btn.on{background:var(--brand-soft);border-color:#bfa7e3;color:var(--brand-deep);font-weight:700}
+
+/* filter */
+.filters{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.4rem}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.42rem 1rem;font-size:.86rem;color:var(--ink-2);transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+.chip.active{background:var(--brand-deep);border-color:var(--brand-deep);color:#fff}
+.empty{display:none;padding:1.6rem;text-align:center;color:var(--muted);background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+.empty.show{display:block}
+
+/* split */
+.split{display:grid;gap:2rem;align-items:center}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow)}
+.feature-list{list-style:none;padding:0;margin:1.2rem 0 0;display:grid;gap:.7rem}
+.feature-list li{display:flex;gap:.7rem;align-items:flex-start;color:var(--ink-2);font-size:.95rem}
+.feature-list li::before{content:"◆";color:var(--accent);font-size:.8rem;line-height:1.9}
+
+/* story / timeline */
+.timeline{list-style:none;margin:0;padding:0;display:grid;gap:1rem}
+.timeline li{background:#fff;border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:12px;padding:1rem 1.2rem;transition:.25s}
+.timeline li:hover{box-shadow:var(--shadow);transform:translateX(4px)}
+.timeline b{color:var(--brand-deep);display:block;margin-bottom:.2rem}
+.timeline span{color:var(--muted);font-size:.9rem}
+
+/* faq */
+.faq{display:grid;gap:.8rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{width:100%;text-align:left;background:none;border:0;padding:1rem 1.1rem;font-weight:700;color:var(--brand-deep);display:flex;justify-content:space-between;gap:1rem;align-items:center}
+.faq-q i{font-style:normal;color:var(--accent);transition:transform .25s;flex:0 0 auto}
+.faq-item.open .faq-q i{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .32s ease;padding:0 1.1rem}
+.faq-item.open .faq-a{padding-bottom:1rem}
+.faq-a p{color:var(--ink-2);font-size:.94rem;margin:0}
+
+/* quotes */
+.quotes{display:grid;gap:1.2rem;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.quote{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;position:relative;transition:.25s}
+.quote:hover{box-shadow:var(--shadow-lg);transform:translateY(-4px)}
+.quote::before{content:"“";position:absolute;top:.2rem;right:1rem;font-size:3.4rem;color:var(--brand-soft);line-height:1}
+.quote p{color:var(--ink-2);font-size:.95rem;position:relative}
+.quote footer{display:flex;align-items:center;gap:.7rem;margin-top:1rem;font-size:.86rem;color:var(--muted)}
+.avatar{width:2.3rem;height:2.3rem;border-radius:50%;background:linear-gradient(135deg,var(--brand),var(--brand-deep));color:#fff;display:grid;place-items:center;font-weight:700;font-size:.85rem;flex:0 0 auto}
+
+/* cta band */
+.cta-band{
+  background:linear-gradient(135deg,var(--brand-deep),#5d2c98);
+  color:#fff;border-radius:22px;padding:clamp(1.8rem,4vw,3rem);margin-inline:auto;
+  display:grid;gap:1.6rem;align-items:center;position:relative;overflow:hidden;
+}
+.cta-band::after{content:"";position:absolute;inset:-30% -10% auto auto;width:60%;height:180%;background:radial-gradient(circle,rgba(201,162,75,.28),transparent 62%)}
+.cta-band h2{color:#fff;font-size:clamp(1.4rem,2.8vw,2rem);position:relative}
+.cta-band p{color:rgba(255,255,255,.85);position:relative;margin-bottom:0}
+.form-row{display:flex;flex-wrap:wrap;gap:.6rem;position:relative}
+.form-row input{
+  flex:1 1 12rem;min-width:0;border:1px solid rgba(255,255,255,.35);background:rgba(255,255,255,.1);
+  color:#fff;border-radius:999px;padding:.75rem 1.1rem;font:inherit;outline:0;
+}
+.form-row input::placeholder{color:rgba(255,255,255,.65)}
+.form-row input:focus{border-color:var(--accent);background:rgba(255,255,255,.16)}
+.form-hint{font-size:.82rem;color:rgba(255,255,255,.75);margin:.6rem 0 0;position:relative}
+
+/* table */
+.table-wrap{overflow-x:auto;background:#fff;border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow)}
+table{border-collapse:collapse;width:100%;min-width:36rem;font-size:.92rem}
+caption{text-align:left;padding:1rem 1.2rem .4rem;font-weight:700;color:var(--brand-deep)}
+th,td{padding:.85rem 1.2rem;border-bottom:1px solid var(--line);text-align:left;color:var(--ink-2)}
+thead th{background:var(--brand-soft);color:var(--brand-deep);font-weight:700;font-size:.86rem;letter-spacing:.04em}
+tbody tr:hover{background:#fbf9ff}
+tbody tr:last-child td{border-bottom:0}
+
+/* footer */
+.site-footer{background:#1a1029;color:rgba(255,255,255,.78);padding:2.8rem 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;gap:1.8rem;grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}
+.footer-grid h4{color:#fff;font-size:.98rem;margin-bottom:.8rem}
+.footer-grid a{display:block;padding:.22rem 0;font-size:.9rem;transition:.2s}
+.footer-grid a:hover{color:var(--accent)}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.1rem;display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.82rem;color:rgba(255,255,255,.55)}
+
+/* floating */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.4rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  border:0;background:var(--brand-deep);color:var(--accent);font-size:1.1rem;box-shadow:var(--shadow-lg);
+  opacity:0;pointer-events:none;transform:translateY(10px);transition:.28s;z-index:60;
+}
+.to-top.show{opacity:1;pointer-events:auto;transform:none}
+.toast{
+  position:fixed;left:50%;bottom:5rem;transform:translate(-50%,14px);background:#241736;color:#fff;
+  padding:.7rem 1.2rem;border-radius:999px;font-size:.88rem;box-shadow:var(--shadow-lg);opacity:0;
+  pointer-events:none;transition:.28s;z-index:80;max-width:88vw;text-align:center;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* responsive */
+@media (min-width:768px){
+  .hero-grid{grid-template-columns:1.05fr 1fr}
+  .hero-stats{grid-template-columns:repeat(4,minmax(0,1fr));max-width:none}
+  .split{grid-template-columns:1fr 1fr}
+  .cta-band{grid-template-columns:1.1fr 1fr}
+  .nav-links{display:flex}
+  .menu-toggle{display:none}
+  .mobile-panel{display:none!important}
+}
+@media (min-width:1024px){
+  body{font-size:1.02rem}
+  .hero{padding-top:5.5rem}
+}
+@media (max-width:480px){
+  .search-box input{width:6rem}
+  .hero-badge{position:static;margin-top:1rem;max-width:none}
+  .logo span.logo-text{font-size:1rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top" aria-label="帝王会所 首页">
+      <span class="logo-mark" aria-hidden="true">帝</span>
+      <span class="logo-text">帝王会所</span>
+    </a>
+
+    <nav class="nav-links" aria-label="主导航">
+      <a href="#services">尊享服务</a>
+      <a href="#experience">空间体验</a>
+      <a href="#membership">会籍体系</a>
+      <a href="#stories">圈层故事</a>
+      <a href="#faq">常见问答</a>
+    </nav>
+
+    <div class="nav-actions">
+      <form class="search-box" role="search" onsubmit="return false" aria-label="页面内搜索">
+        <input id="searchInput" type="search" placeholder="搜索服务 / 会籍" aria-label="输入关键词搜索页面内容">
+        <button type="button" id="searchBtn">搜索</button>
+      </form>
+      <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mobilePanel" aria-label="展开或收起导航菜单">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+  <div class="mobile-panel" id="mobilePanel">
+    <div class="wrap">
+      <a href="#services">尊享服务</a>
+      <a href="#experience">空间体验</a>
+      <a href="#membership">会籍体系</a>
+      <a href="#stories">圈层故事</a>
+      <a href="#faq">常见问答</a>
+      <a href="#contact">预约与联系</a>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">私人会所 · 尊崇礼遇</span>
+        <h1>帝王会所，为懂得分寸的人保留<em>体面而私密</em>的空间</h1>
+        <p class="hero-lead">帝王会所是一家以高端私享会籍为核心的品牌会所，围绕私人管家、至尊接待、专属宴席与名流社交四大方向展开服务。我们相信，真正的高端不是喧闹的排场，而是恰到好处的照顾：你需要时有人在场，你想安静时无人打扰。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#membership">查看会籍体系</a>
+          <a class="btn btn-ghost" href="#services">了解尊享服务</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>14</b><span>年品牌沉淀</span></div>
+          <div class="stat"><b>24h</b><span>管家响应机制</span></div>
+          <div class="stat"><b>3800+</b><span>在册贵宾会籍</span></div>
+          <div class="stat"><b>98.2%</b><span>年度续约口碑</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1541971875076-8f970d573be6?auto=format&fit=crop&w=1000&q=70" alt="帝王会所私享会客厅的暖光氛围与接待空间" loading="eager" width="1000" height="667">
+        <div class="hero-badge"><i aria-hidden="true"></i><span>会籍审核制 · 预约制接待</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="services">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="section-tag">尊享服务</span>
+        <h2>帝王会所的五大尊享服务方向</h2>
+        <p>帝王会所的服务不追求项目数量，而强调每一项的完成度。以下服务均由专属管家协同执行，从预约到离场形成完整闭环，避免多次转述与信息衰减。你可以按下方标签筛选，查看最贴近你需求的服务模块。</p>
+      </div>
+
+      <div class="filters" role="group" aria-label="服务标签筛选">
+        <button class="chip active" data-filter="all" type="button">全部服务</button>
+        <button class="chip" data-filter="reception" type="button">至尊接待</button>
+        <button class="chip" data-filter="butler" type="button">私人管家</button>
+        <button class="chip" data-filter="banquet" type="button">专属宴席</button>
+        <button class="chip" data-filter="social" type="button">名流社交</button>
+      </div>
+
+      <div class="cards" id="serviceCards">
+        <article class="card" data-cat="reception" data-search="至尊接待 迎宾 车辆 机场">
+          <div class="card-icon" aria-hidden="true">◈</div>
+          <h3>至尊接待与迎宾</h3>
+          <p>从车辆抵达、专属电梯到入席引导，均由专人提前到场确认。帝王会所把接待视为一次完整叙事：先确认宾客偏好，再核对动线、温度、香氛与背景音乐，让客人推开门的瞬间就进入被照顾的状态。</p>
+          <div class="meta">
+            <div class="tags"><span class="tag">全程专人</span><span class="tag">提前踏勘</span></div>
+            <button class="like-btn" type="button" data-likes="128"><span aria-hidden="true">♡</span><span class="num">128</span></button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="butler" data-search="私人管家 行程 预约 生活助理">
+          <div class="card-icon" aria-hidden="true">◉</div>
+          <h3>一对一私人管家</h3>
+          <p>每位正式会籍贵宾对应一位主责管家与一位备份管家，长期跟随、熟悉习惯。从行程确认、餐厅预订、伴手礼准备到临时变更方案，管家只做二选一的建议，不做冗长的请示，帮助你把决策时间压到最短。</p>
+          <div class="meta">
+            <div class="tags"><span class="tag">长期跟随</span><span class="tag">双管家备份</span></div>
+            <button class="like-btn" type="button" data-likes="214"><span aria-hidden="true">♡</span><span class="num">214</span></button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="banquet" data-search="专属宴席 私宴 主厨 定制菜单">
+          <div class="card-icon" aria-hidden="true">◇</div>
+          <h3>专属宴席与定制菜单</h3>
+          <p>依据来宾构成与时令食材定制菜单，主厨在开席前完成试菜沟通，忌口、过敏与饮食禁忌逐项标注。帝王会所私宴厅可容纳小型品鉴会与家宴，也有安静的独立包间供重要谈话使用。</p>
+          <div class="meta">
+            <div class="tags"><span class="tag">时令主厨</span><span class="tag">逐项忌口</span></div>
+            <button class="like-btn" type="button" data-likes="176"><span aria-hidden="true">♡</span><span class="num">176</span></button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="social" data-search="名流社交 圈层 沙龙 私享会">
+          <div class="card-icon" aria-hidden="true">✦</div>
+          <h3>名流社交与圈层沙龙</h3>
+          <p>帝王会所每月组织小规模私享会，围绕艺术收藏、城市更新、健康管理、家族传承等主题展开。我们控制人数与身份结构，让交流保持真实密度，避免流于寒暄的社交消耗。</p>
+          <div class="meta">
+            <div class="tags"><span class="tag">限额邀约</span><span class="tag">主题沙龙</span></div>
+            <button class="like-btn" type="button" data-likes="243"><span aria-hidden="true">♡</span><span class="num">243</span></button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="butler" data-search="礼宾 出行 健康 生活服务">
+          <div class="card-icon" aria-hidden="true">❖</div>
+          <h3>礼宾与生活事务代办</h3>
+          <p>包含出行礼宾、健康体检协调、礼物挑选与代送、重要日期的提醒与布置。帝王会所把琐碎事务收拢到一条通道，减少贵宾在不同供应商之间反复确认的精力损耗。</p>
+          <div class="meta">
+            <div class="tags"><span class="tag">一站代办</span><span class="tag">进度可查</span></div>
+            <button class="like-btn" type="button" data-likes="98"><span aria-hidden="true">♡</span><span class="num">98</span></button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="reception" data-search="商务接待 私密会谈 会议 安静">
+          <div class="card-icon" aria-hidden="true">❑</div>
+          <h3>商务私密接待</h3>
+          <p>独立会议室、静音动线与保密约定并存。适合需要低调处理的重要会谈与签约前沟通。帝王会所对接待人员实行保密培训，服务过程不留影像、不做对外披露。</p>
+          <div class="meta">
+            <div class="tags"><span class="tag">静音动线</span><span class="tag">保密约定</span></div>
+            <button class="like-btn" type="button" data-likes="87"><span aria-hidden="true">♡</span><span class="num">87</span></button>
+          </div>
+        </article>
+      </div>
+      <div class="empty" id="emptyState">没有找到匹配的服务，请尝试更换关键词，或点击“全部服务”查看完整列表。</div>
+    </div>
+  </section>
+
+  <section id="experience">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="section-tag">空间体验</span>
+        <h2>把空间做轻，把细节做重</h2>
+        <p>帝王会所的空间设计遵循“低存在感”原则。灯光以2700K暖光为主，座椅间距保证谈话不被旁人听到，服务动线与客人动线彻底分离，让宾客始终处在不被凝视的位置。</p>
+      </div>
+
+      <div class="split">
+        <div>
+          <h3>会客厅：让人愿意坐下来的地方</h3>
+          <p>会客厅的沙发高度、靠背角度与茶几进深都做过反复调整，目的只有一个——让谈话可以自然延伸到九十分钟而不觉得疲惫。墙角布置了可移动屏风，需要时可以迅速划出半私密区域。</p>
+          <p>帝王会所并不主张用繁复装饰制造压迫感。我们把注意力放在触感、声音和气味上：羊毛脚感、木饰面回响、隔音门缝处理，以及随季节更换的香氛。这些细节不会出现在照片里，却决定了宾客是否放松。</p>
+          <ul class="feature-list">
+            <li>独立新风与恒温控制，空气始终清爽</li>
+            <li>服务人员不主动搭话，响应以手势交流优先</li>
+            <li>包间可上锁，门禁与预约系统联动</li>
+            <li>夜间灯光自动渐暗，离场前十分钟提醒</li>
+          </ul>
+        </div>
+        <div>
+          <img src="https://images.unsplash.com/photo-1519710164239-da123dc03ef4?auto=format&fit=crop&w=900&q=70" alt="帝王会所会客厅内的暖色灯光与低矮沙发布置" loading="lazy" width="900" height="600">
+        </div>
+      </div>
+
+      <div class="split" style="margin-top:2.6rem">
+        <div style="order:2">
+          <h3>私宴厅：让一桌人吃得舒服</h3>
+          <p>私宴厅采用分区上菜方式，避免多人转动餐台的局促感。主厨会在开席前十分钟向管家确认最终人数与节奏，随后按凉、汤、热、主食的顺序推进，既不拖沓，也不催菜。</p>
+          <p>帝王会所的菜单设计强调本地食材与当季风味，酒单则由驻场顾问根据菜序搭配。若宾客需要谈事，管家可安排上菜间隔拉长，把时间留给谈话；若以聚会为主，节奏则会更轻快。</p>
+          <ul class="feature-list">
+            <li>每位宾客独立餐具，忌口信息桌面提示</li>
+            <li>上菜动线与交谈区域分离，不打扰主宾</li>
+            <li>可选无酒精搭配方案，兼顾清醒与风味</li>
+          </ul>
+        </div>
+        <div style="order:1">
+          <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=70" alt="帝王会所私宴厅中摆放整齐的定制宴席餐桌" loading="lazy" width="900" height="600">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="membership">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="section-tag">会籍体系</span>
+        <h2>三级会籍，按需要选择，而不是按价格攀比</h2>
+        <p>帝王会所采用审核制入会，申请需经推荐与面谈两个环节。我们不追求会籍数量，更在意会员之间的相处是否舒适。以下为当前公开的会籍层级说明，具体权益以签约时确认为准。</p>
+      </div>
+
+      <div class="table-wrap">
+        <table>
+          <caption>帝王会所会籍层级与核心权益对照</caption>
+          <thead>
+            <tr><th scope="col">会籍层级</th><th scope="col">适用人群</th><th scope="col">核心权益</th><th scope="col">响应时效</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>尊享会籍</td><td>个人贵宾，注重接待与宴请</td><td>管家预约、私宴厅优先、月度沙龙邀约</td><td>4小时内响应</td></tr>
+            <tr><td>臻享会籍</td><td>高频商务接待与家庭聚会</td><td>双管家配置、专属包间保留、定制菜单、礼宾代办</td><td>1小时内响应</td></tr>
+            <tr><td>帝王会籍</td><td>需要长期私密空间与深度服务</td><td>年包场时段、跨城协同、专属活动策划、优先档期</td><td>30分钟内响应</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="cards" style="margin-top:1.6rem">
+        <article class="card">
+          <h3>入会流程</h3>
+          <p>推荐或自荐提交 → 初步沟通了解需求 → 面谈与空间实地参观 → 确认会籍层级 → 完成签约与管家对接。全流程通常需要三到五个工作日，帝王会所不设加急通道，以确保双向了解充分。</p>
+        </article>
+        <article class="card">
+          <h3>预约与保留规则</h3>
+          <p>私宴厅与会议室需提前预约，帝王会籍可享固定档期保留。临时变更请尽量提前四小时告知，以便管家调整人手与备料。轻度调整不额外收费，避免用复杂条款消耗信任。</p>
+        </article>
+        <article class="card">
+          <h3>保密与隐私承诺</h3>
+          <p>帝王会所对会员信息、行程安排与到访记录实行分级管理，仅主责管家与值班主管可查阅必要部分。未经本人明确同意，任何工作人员不得记录、传播或对外引用会员的身份与活动信息。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="stories">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="section-tag">圈层故事</span>
+        <h2>贵宾们怎么描述在帝王会所的体验</h2>
+        <p>以下口碑片段来自会籍贵宾的日常交流与年度回访，经过本人同意后隐去姓名使用。我们认为，真实的服务评价远比华丽的宣传语更有说服力。</p>
+      </div>
+
+      <div class="quotes">
+        <blockquote class="quote">
+          <p>最打动我的是管家不抢戏。约了重要客人谈事，整个过程几乎感觉不到服务人员存在，但杯子永远是满的，空调温度也刚刚好。会结束的时候，车已经停在门口了。</p>
+          <footer><span class="avatar" aria-hidden="true">陈</span><span>陈先生 · 制造业企业负责人</span></footer>
+        </blockquote>
+        <blockquote class="quote">
+          <p>家里长辈生日在这里办的私宴，主厨提前问了忌口，菜单还做了低盐版本。帝王会所在这些细枝末节上很稳，不会让你现场操心，也不会事后才发现漏了什么。</p>
+          <footer><span class="avatar" aria-hidden="true">林</span><span>林女士 · 建筑设计师</span></footer>
+        </blockquote>
+        <blockquote class="quote">
+          <p>我比较常参加他们的圈层沙龙，人数控制得少，话题也不流于表面。聊收藏也聊城市改造，认识了几位聊得来的朋友。这种密度在城市里其实很难得。</p>
+          <footer><span class="avatar" aria-hidden="true">周</span><span>周先生 · 文化基金合伙人</span></footer>
+        </blockquote>
+      </div>
+
+      <h3 style="margin-top:2.2rem">帝王会所年度大事记</h3>
+      <ul class="timeline">
+        <li><b>2012 · 品牌创立</b><span>第一家会所空间落成，确立预约制接待与管家服务的基本框架。</span></li>
+        <li><b>2016 · 私宴厅启用</b><span>引入驻场主厨与定制菜单机制，帝王会所开始承接小型品鉴与家宴。</span></li>
+        <li><b>2019 · 会籍审核制升级</b><span>建立推荐与面谈双环节，会籍结构更为稳定，会员续约率显著提升。</span></li>
+        <li><b>2022 · 圈层沙龙常态化</b><span>每月固定主题私享会，覆盖艺术收藏、健康管理与家族事务等议题。</span></li>
+        <li><b>2024 · 跨城协同服务上线</b><span>帝王会所与多座城市的合作场地建立衔接，异地接待体验保持一致标准。</span></li>
+        <li><b>2026 · 数字管家台发布</b><span>预约、修改与进度查询集中至同一入口，服务响应与记录更加清晰透明。</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="section-tag">常见问答</span>
+        <h2>关于帝王会所的常见疑问</h2>
+        <p>我们整理了咨询中出现频率最高的问题，尽量把规则讲清楚。若仍有疑问，可通过页面底部的预约通道与值班主管沟通。</p>
+      </div>
+
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">帝王会所是会员制吗？非会员可以到访吗？<i aria-hidden="true">＋</i></button>
+          <div class="faq-a"><p>帝王会所以会员制为核心，日常接待主要面向在册会籍贵宾。非会员可在会员推荐或提前预约的情况下体验一次到访，由值班主管陪同参观并说明服务内容。我们建议先预约再前往，以免现场等候。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">会籍审核大概需要多久？主要看什么？<i aria-hidden="true">＋</i></button>
+          <div class="faq-a"><p>通常在三到五个工作日完成。审核重点不在资产规模，而在到访目的、使用频率预期以及对会所氛围的理解是否一致。帝王会所更希望会籍结构稳定、彼此相处舒适，因此面谈环节会相对耐心。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">私人管家可以处理会所以外的安排吗？<i aria-hidden="true">＋</i></button>
+          <div class="faq-a"><p>可以。帝王会所的管家团队覆盖出行礼宾、健康体检协调、礼物挑选与代送、重要日期提醒等日常事务。涉及专业医疗、法律与投资判断的部分，我们只协助对接与协调，不代替专业人士给出意见。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">私密包间如何保证谈话不被听到？<i aria-hidden="true">＋</i></button>
+          <div class="faq-a"><p>包间采用独立隔音设计，门缝与墙面做过处理，服务动线与宾客通道分离。需要时管家可在门外等候，通过预约设备接收需求。帝王会所对工作人员实行保密培训，不接受任何形式的外部打探。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">会籍可以转让或转赠吗？<i aria-hidden="true">＋</i></button>
+          <div class="faq-a"><p>帝王会所的会籍以个人或家庭名义登记，原则上不支持自由转让。若因特殊原因需要变更使用人，可提交书面说明，由会籍顾问评估后办理登记调整。具体规则会在签约前逐条确认，避免后续误解。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2>预约一次到访，先感受再决定</h2>
+          <p>留下联系方式，帝王会所的值班主管会在一个工作日内与你确认时间与到访目的。我们不做电话推销，也不在未同意的情况下发送营销信息。</p>
+        </div>
+        <form class="form-row" id="bookForm" aria-label="预约到访表单">
+          <input type="tel" id="bookPhone" placeholder="请输入手机号" aria-label="手机号" inputmode="numeric" required>
+          <button class="btn btn-primary" type="submit">预约到访</button>
+          <p class="form-hint" id="bookHint">提交即为同意用于本次预约联系，信息仅由接待主管查阅。</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>帝王会所</h4>
+        <p style="font-size:.9rem">帝王会所专注高端私享会籍，以私人管家为核心，提供至尊接待、专属宴席与名流社交空间。帝王会所坚持预约制接待与保密服务，让每一次到访都从容、体面。</p>
+      </div>
+      <div>
+        <h4>服务导航</h4>
+        <a href="#services">尊享服务</a>
+        <a href="#experience">空间体验</a>
+        <a href="#membership">会籍体系</a>
+        <a href="#stories">圈层故事</a>
+      </div>
+      <div>
+        <h4>了解我们</h4>
+        <a href="#faq">常见问答</a>
+        <a href="#contact">预约与联系</a>
+        <a href="#top">回到顶部</a>
+      </div>
+      <div>
+        <h4>接待时间</h4>
+        <p style="font-size:.9rem;margin-bottom:.4rem">每日 10:00 — 22:00</p>
+        <p style="font-size:.9rem;margin-bottom:0">管家响应机制：24 小时</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 帝王会所 · 高端私享会籍品牌</span>
+      <span>预约制接待 · 会籍审核制</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到页面顶部" type="button">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2400);
+  }
+
+  /* 移动端导航折叠 */
+  var toggle = document.getElementById('menuToggle');
+  var panel = document.getElementById('mobilePanel');
+  toggle.addEventListener('click', function(){
+    var open = panel.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  panel.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      panel.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 导航当前位置高亮 */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.nav-links a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          navLinks.forEach(function(a){
+            a.classList.toggle('is-active', a.getAttribute('href') === '#' + en.target.id);
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){ if(s) io.observe(s); });
+  }
+
+  /* 服务卡片：标签筛选 + 关键词搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#serviceCards .card'));
+  var empty = document.getElementById('emptyState');
+  var searchInput = document.getElementById('searchInput');
+  var activeFilter = 'all';
+  var searchTerm = '';
+
+  function applyFilter(){
+    var shown = 0;
+    cards.forEach(function(card){
+      var okCat = activeFilter === 'all' || card.dataset.cat === activeFilter;
+      var text = (card.dataset.search + ' ' + card.textContent).toLowerCase();
+      var okSearch = !searchTerm || text.indexOf(searchTerm) !== -1;
+      var show = okCat && okSearch;
+      card.style.display = show ? '' : 'none';
+      if(show) shown++;
+    });
+    empty.classList.toggle('show', shown === 0);
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeFilter = chip.dataset.filter;
+      applyFilter();
+    });
+  });
+
+  function runSearch(){
+    searchTerm = (searchInput.value || '').trim().toLowerCase();
+    applyFilter();
+    if(searchTerm){
+      var first = cards.filter(function(c){ return c.style.display !== 'none'; })[0];
+      if(first){
+        document.getElementById('services').scrollIntoView({behavior:'smooth', block:'start'});
+        showToast('已为你筛选出相关内容');
+      } else {
+        showToast('未找到匹配服务，试试其他关键词');
+      }
+    } else {
+      showToast('已显示全部服务');
+    }
+  }
+  document.getElementById('searchBtn').addEventListener('click', runSearch);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); runSearch(); }
+  });
+  searchInput.addEventListener('input', function(){
+    if(searchInput.value.trim() === '' ){ searchTerm = ''; applyFilter(); }
+  });
+
+  /* 点赞状态切换 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('on');
+      var base = parseInt(btn.dataset.likes, 10) || 0;
+      var num = btn.querySelector('.num');
+      var icon = btn.querySelector('span');
+      num.textContent = on ? base + 1 : base;
+      icon.textContent = on ? '♥' : '♡';
+      showToast(on ? '感谢你的点赞' : '已取消点赞');
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+      a.style.maxHeight = open ? a.scrollHeight + 'px' : '0px';
+    });
+  });
+
+  /* 预约表单前端反馈 */
+  var form = document.getElementById('bookForm');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var phone = document.getElementById('bookPhone').value.trim();
+    if(!/^1[3-9]\d{9}$/.test(phone)){
+      showToast('请填写正确的 11 位手机号码');
+      return;
+    }
+    showToast('预约信息已提交，值班主管将与你确认到访时间');
+    form.reset();
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 400);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
